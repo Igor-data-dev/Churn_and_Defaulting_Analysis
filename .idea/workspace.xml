@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="c6a344e4-13ac-494f-ba21-e6da400627ec" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.idea/Defaulting_bank_Analyses.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/6 README.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/7 Requirements.md" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/.name" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/Defaulting_Bank_Project.iml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/misc.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/modules.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/vcs.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/9 .idea/workspace.xml" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Instruções em Vídeo/en/project_roadmap_en.mp4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Instruções em Vídeo/es/roadmap_proyecto_es.mp4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/Instruções em Vídeo/pt/roadmap_projeto_pt.mp4.txt" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/config.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/data_generation.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/db_connection.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/main.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/schema.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_data_generator.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_db_utils.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_pipeline_integration.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tests/test_schema_creator.py" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="Python Script" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;customColor&quot;: &quot;&quot;,
+  &quot;associatedIndex&quot;: 8
+}</component>
+  <component name="ProjectId" id="349ylhdd4kiUJYlRX1c3BOcBo2d" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
+    &quot;Python.config.executor&quot;: &quot;Run&quot;,
+    &quot;Python.data_generation.executor&quot;: &quot;Run&quot;,
+    &quot;Python.db_connection.executor&quot;: &quot;Run&quot;,
+    &quot;Python.insert_data.executor&quot;: &quot;Run&quot;,
+    &quot;Python.main.executor&quot;: &quot;Run&quot;,
+    &quot;Python.schema.executor&quot;: &quot;Run&quot;,
+    &quot;Python.test_data_generator.executor&quot;: &quot;Run&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;last_opened_file_path&quot;: &quot;C:/Users/igorm/PycharmProjects/Defaulting_bank_Analyses&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;com.jetbrains.python.configuration.PyActiveSdkModuleConfigurable&quot;
+  }
+}</component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="bundled-python-sdk-ce6832f46686-7b97d883f26b-com.jetbrains.pycharm.pro.sharedIndexes.bundled-PY-252.25557.178" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="Default task">
+      <changelist id="c6a344e4-13ac-494f-ba21-e6da400627ec" name="Changes" comment="" />
+      <created>1760640234597</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1760640234597</updated>
+    </task>
+    <servers />
+  </component>
+  <component name="XDebuggerManager">
+    <breakpoint-manager>
+      <breakpoints>
+        <line-breakpoint enabled="true" suspend="THREAD" type="python-line">
+          <url>file://$PROJECT_DIR$/src/db_connection.py</url>
+          <line>15</line>
+          <option name="timeStamp" value="1" />
+        </line-breakpoint>
+      </breakpoints>
+    </breakpoint-manager>
+  </component>
+</project>
